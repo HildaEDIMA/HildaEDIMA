@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Quicksand&weight=600&size=22&pause=1000&color=F472B6&center=true&vCenter=true&width=520&lines=Statistician-economist+student+%40+ENSAE+Dakar+%F0%9F%93%8A;Spatial+data+science+%F0%9F%97%BA%EF%B8%8F;Satellites+%2B+time+series+%F0%9F%9B%B0%EF%B8%8F;Remote+sensing+for+agriculture+%26+health+%F0%9F%8C%BE%F0%9F%A6%9F" alt="Typing SVG" /></a>
+  <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Quicksand&weight=600&size=18&pause=1000&color=F472B6&center=true&vCenter=true&width=600&lines=Statistician-economist+student+%40+ENSAE+Dakar+%F0%9F%93%8A;Spatial+data+science+%F0%9F%97%BA%EF%B8%8F;Satellites+%2B+time+series+%F0%9F%9B%B0%EF%B8%8F;Remote+sensing+for+agriculture+%26+health+%F0%9F%8C%BE%F0%9F%A6%9F" alt="Typing SVG" /></a>
 </p>
 
 ### ✨ About me (｡•ᴗ•｡)
